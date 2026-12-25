@@ -21,7 +21,7 @@
 ## Executive Summary
 Vending machines are physically constrained retail environments. With limited slots (capacity), every product choice represents an opportunity cost. Traditionally, stocking decisions are made based on human intuition or static historical averages, leading to "squatters" (low-velocity items taking up space) and stockouts of high-demand items.
 
-This project implements a **Predict-then-Optimize** framework to automate assortment optimization. By combining Machine Learning (to predict sales probability) with Integer Programming (to minimize economic regret), this system achieved a **51% reduction in opportunity cost** compared to the status quo.
+This project implements a **Predict-then-Optimize** framework to automate assortment optimization. By combining Machine Learning (to predict sales probability) with Integer Programming (to minimize economic regret), this system achieved a **46% reduction in opportunity cost** compared to the status quo.
 
 ## How It Works
 The system operates in two distinct phases:
