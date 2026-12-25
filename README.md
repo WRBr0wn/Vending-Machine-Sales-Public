@@ -59,7 +59,7 @@ The repository will be organized into two main workflows to demonstrate the evol
 
 ## Results & Validation
 During the pilot analysis of 239 machines across the UMN campus:
-* **Financial Impact:** The optimized assortments demonstrated a projected **23.8% to 51% improvement** in revenue efficiency per machine.
+* **Financial Impact:** The optimized assortments demonstrated a projected **23.8% to 46% improvement** in revenue efficiency per machine.
 * **Strategic Shift:** The model successfully identified shifting demand patterns, prioritizing coffee products in academic buildings during winter months while prioritizing energy drinks in recreational centers.
 
 ## Technologies Used
@@ -67,4 +67,4 @@ During the pilot analysis of 239 machines across the UMN campus:
 * **Julia:** JuMP (Modeling Language), GLPK (Solver), JSON (Interoperability).
 
 ---
-*Created by Wyatt Brown & Drew Johnson. This project served as the final project for the IE 5533 course at the University of Minnesota.*
+*Created by Wyatt Brown. This project served as the final project for the IE 5533 course at the University of Minnesota.*
